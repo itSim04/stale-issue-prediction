@@ -1,0 +1,412 @@
+field,non_null_count,completeness,dtype,sample_value
+fields.customfield_12312848.disabled,30000,1.0,object,False
+expand,30000,1.0,object,"operations,versionedRepresentations,editmeta,changelog,renderedFields"
+id,30000,1.0,object,14386212
+self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issue/14386212
+key,30000,1.0,object,XNIO-396
+fields.customfield_12316242.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14353
+fields.customfield_12316242.value,30000,1.0,object,ToDo
+fields.customfield_12316242.id,30000,1.0,object,14353
+fields.customfield_12316242.disabled,30000,1.0,object,False
+fields.customfield_12317298.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15544
+fields.customfield_12317298.value,30000,1.0,object,Untriaged
+fields.customfield_12317298.id,30000,1.0,object,15544
+fields.customfield_12317298.disabled,30000,1.0,object,False
+fields.customfield_12312848.id,30000,1.0,object,11656
+fields.customfield_12312848.value,30000,1.0,object,+
+fields.customfield_12314740,30000,1.0,object,{summaryBean=com.atlassian.jira.plugin.devstatus.rest.SummaryBean@51f8ddb2[summa...
+fields.customfield_12312848.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/11656
+fields.customfield_12317337.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15512
+fields.customfield_12311240.id,30000,1.0,object,12329564
+fields.customfield_12311240.name,30000,1.0,object,7.backlog.GA
+fields.customfield_12311240.archived,30000,1.0,object,False
+fields.customfield_12311240.released,30000,1.0,object,False
+fields.customfield_12311240.releaseDate,30000,1.0,object,2017-12-14
+fields.customfield_12311240.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/version/12329564
+fields.customfield_12318341.fields.priority.id,30000,1.0,object,10001
+fields.customfield_12318341.fields.issuetype.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issuetype/10700
+fields.customfield_12318341.fields.issuetype.id,30000,1.0,object,10700
+fields.customfield_12318341.fields.issuetype.description,30000,1.0,object,Capability or a well-defined set of functionality that delivers business value. ...
+fields.customfield_12318341.fields.issuetype.iconUrl,30000,1.0,object,https://issues.redhat.com/secure/viewavatar?size=xsmall&avatarId=13271&avatarTyp...
+fields.customfield_12318341.fields.issuetype.name,30000,1.0,object,Feature
+fields.customfield_12318341.fields.issuetype.subtask,30000,1.0,object,False
+fields.customfield_12317285.id,30000,1.0,object,15552
+fields.customfield_12317285.disabled,30000,1.0,object,False
+fields.reporter.self,30000,1.0,object,<<|author_self|>>
+fields.reporter.name,30000,1.0,object,<<|author_name|0c8421a9-a18c-4878-a313-5cfe35529b32|>>
+fields.reporter.key,30000,1.0,object,<<|author_key|86ff3c5f-3a25-4ec3-940b-712a9277d8ae|>>
+fields.creator.name,30000,1.0,object,<<|author_name|0c8421a9-a18c-4878-a313-5cfe35529b32|>>
+fields.creator.key,30000,1.0,object,<<|author_key|86ff3c5f-3a25-4ec3-940b-712a9277d8ae|>>
+fields.creator.avatarUrls,30000,1.0,object,<<|author_avatarUrls|>>
+fields.creator.displayName,30000,1.0,object,<<|author_displayName|2930b63d-ce76-4152-b7d0-be5cb43fdd78|>>
+fields.creator.active,30000,1.0,object,True
+fields.creator.timeZone,30000,1.0,object,<<|author_timeZone|>>
+fields.customfield_12317285.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15552
+fields.customfield_12317285.value,30000,1.0,object,Untriaged
+fields.customfield_12317310.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15600
+fields.customfield_12317310.value,30000,1.0,object,"If docs needed, set a value"
+fields.customfield_12317310.id,30000,1.0,object,15600
+fields.customfield_12317310.disabled,30000,1.0,object,False
+fields.creator.self,30000,1.0,object,<<|author_self|>>
+fields.customfield_12318341.fields.status.statusCategory.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/statuscategory/2
+fields.customfield_12318341.fields.status.statusCategory.key,30000,1.0,object,new
+fields.customfield_12318341.fields.status.statusCategory.colorName,30000,1.0,object,blue-gray
+fields.customfield_12318341.fields.status.statusCategory.name,30000,1.0,object,To Do
+fields.customfield_12318341.fields.priority.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/priority/10001
+fields.customfield_12318341.fields.priority.iconUrl,30000,1.0,object,https://issues.redhat.com/images/icons/priorities/critical.svg
+fields.customfield_12318341.fields.priority.name,30000,1.0,object,Urgent
+fields.customfield_12316941.id,30000,1.0,object,14953
+fields.customfield_12316941.disabled,30000,1.0,object,False
+fields.customfield_12318341.fields.summary,30000,1.0,object,Improve upgrades   
+fields.customfield_12318341.fields.status.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/status/10020
+fields.customfield_12318341.fields.status.description,30000,1.0,object,The team is planning to do this work and it has a priority set
+fields.customfield_12318341.fields.status.iconUrl,30000,1.0,object,https://issues.redhat.com/
+fields.customfield_12318341.fields.status.name,30000,1.0,object,To Do
+fields.customfield_12318341.fields.status.id,30000,1.0,object,10020
+fields.customfield_12316243.active,30000,1.0,object,True
+fields.customfield_12316243.timeZone,30000,1.0,object,Asia/Kolkata
+fields.customfield_12316940.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14950
+fields.customfield_12316940.value,30000,1.0,object,Green
+fields.customfield_12316940.id,30000,1.0,object,14950
+fields.customfield_12316940.disabled,30000,1.0,object,False
+fields.customfield_12316941.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14953
+fields.customfield_12316941.value,30000,1.0,object,Green
+fields.customfield_12316243.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/user?username=knarra%40redhat.com
+fields.customfield_12316243.name,30000,1.0,object,knarra@redhat.com
+fields.customfield_12316243.key,30000,1.0,object,knarra
+fields.customfield_12316243.avatarUrls.48x48,30000,1.0,object,https://www.gravatar.com/avatar/4e6fb67fcf2f14250c44aeea5eca96e2?d=mm&s=48
+fields.customfield_12316243.avatarUrls.24x24,30000,1.0,object,https://www.gravatar.com/avatar/4e6fb67fcf2f14250c44aeea5eca96e2?d=mm&s=24
+fields.customfield_12316243.avatarUrls.16x16,30000,1.0,object,https://www.gravatar.com/avatar/4e6fb67fcf2f14250c44aeea5eca96e2?d=mm&s=16
+fields.customfield_12316243.avatarUrls.32x32,30000,1.0,object,https://www.gravatar.com/avatar/4e6fb67fcf2f14250c44aeea5eca96e2?d=mm&s=32
+fields.customfield_12316243.displayName,30000,1.0,object,Rama Kasturi Narra
+fields.issuetype.iconUrl,30000,1.0,object,https://issues.redhat.com/secure/viewavatar?size=xsmall&avatarId=13263&avatarTyp...
+fields.issuetype.name,30000,1.0,object,Bug
+fields.issuetype.subtask,30000,1.0,bool,False
+fields.project.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/project/12310680
+fields.project.id,30000,1.0,object,12310680
+fields.votes.hasVoted,30000,1.0,bool,False
+fields.customfield_12317326.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15468
+fields.customfield_12317326.value,30000,1.0,object,False
+fields.customfield_12317326.id,30000,1.0,object,15468
+fields.customfield_12317326.disabled,30000,1.0,object,False
+fields.issuetype.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issuetype/1
+fields.issuetype.id,30000,1.0,object,1
+fields.progress.progress,30000,1.0,int64,0
+fields.progress.total,30000,1.0,int64,0
+fields.votes.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issue/XNIO-396/votes
+fields.votes.votes,30000,1.0,int64,0
+fields.reporter.avatarUrls,30000,1.0,object,<<|author_avatarUrls|>>
+fields.reporter.displayName,30000,1.0,object,<<|author_displayName|2930b63d-ce76-4152-b7d0-be5cb43fdd78|>>
+fields.reporter.active,30000,1.0,object,True
+fields.reporter.timeZone,30000,1.0,object,<<|author_timeZone|>>
+fields.aggregateprogress.progress,30000,1.0,int64,0
+fields.aggregateprogress.total,30000,1.0,int64,0
+fields.watches.isWatching,30000,1.0,bool,False
+fields.customfield_12317260.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/17170
+fields.customfield_12317260.value,30000,1.0,object,?
+fields.customfield_12317260.id,30000,1.0,object,17170
+fields.customfield_12317260.disabled,30000,1.0,object,False
+fields.customfield_12317261.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/17168
+fields.customfield_12317261.value,30000,1.0,object,?
+fields.customfield_12317261.id,30000,1.0,object,17168
+fields.customfield_12317258.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15198
+fields.customfield_12317258.value,30000,1.0,object,Unclassifed
+fields.customfield_12317258.id,30000,1.0,object,15198
+fields.customfield_12317258.disabled,30000,1.0,object,False
+fields.watches.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issue/XNIO-396/watchers
+fields.watches.watchCount,30000,1.0,int64,1
+fields.project.projectCategory.id,30000,1.0,object,10100
+fields.project.projectCategory.description,30000,1.0,object,Projects related to miscellaneous technologies.
+fields.project.projectCategory.name,30000,1.0,object,Other
+fields.workratio,30000,1.0,int64,-1
+fields.project.key,30000,1.0,object,XNIO
+fields.project.name,30000,1.0,object,XNIO
+fields.project.projectTypeKey,30000,1.0,object,software
+fields.project.avatarUrls.48x48,30000,1.0,object,https://issues.redhat.com/secure/projectavatar?pid=12310680&avatarId=10818
+fields.project.avatarUrls.24x24,30000,1.0,object,https://issues.redhat.com/secure/projectavatar?size=small&pid=12310680&avatarId=...
+fields.project.avatarUrls.16x16,30000,1.0,object,https://issues.redhat.com/secure/projectavatar?size=xsmall&pid=12310680&avatarId...
+fields.project.avatarUrls.32x32,30000,1.0,object,https://issues.redhat.com/secure/projectavatar?size=medium&pid=12310680&avatarId...
+fields.project.projectCategory.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/projectCategory/10100
+fields.customfield_12316542.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14655
+fields.customfield_12316542.value,30000,1.0,object,False
+fields.customfield_12316542.id,30000,1.0,object,14655
+fields.customfield_12316542.disabled,30000,1.0,object,False
+fields.customfield_12317540.id,30000,1.0,object,16156
+fields.customfield_12317540.disabled,30000,1.0,object,False
+fields.updated,30000,1.0,object,2021-12-10T16:24:43.000+0000
+fields.customfield_12317353.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15994
+fields.customfield_12317353.value,30000,1.0,object,False
+fields.customfield_12317353.id,30000,1.0,object,15994
+fields.customfield_12317353.disabled,30000,1.0,object,False
+fields.customfield_12317264.disabled,30000,1.0,object,False
+fields.created,30000,1.0,object,2021-12-10T16:24:43.000+0000
+fields.customfield_12317386.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15613
+fields.customfield_12317386.value,30000,1.0,object,Migrate
+fields.customfield_12317386.id,30000,1.0,object,15613
+fields.customfield_12317386.disabled,30000,1.0,object,False
+fields.customfield_12317540.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/16156
+fields.customfield_12317540.value,30000,1.0,object,Not Supported
+fields.customfield_12317261.disabled,30000,1.0,object,False
+fields.customfield_12317263.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/17169
+fields.customfield_12317263.value,30000,1.0,object,?
+fields.customfield_12317263.id,30000,1.0,object,17169
+fields.customfield_12317263.disabled,30000,1.0,object,False
+fields.customfield_12317264.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/17171
+fields.customfield_12317264.value,30000,1.0,object,?
+fields.customfield_12317264.id,30000,1.0,object,17171
+fields.customfield_12317368.disabled,30000,1.0,object,False
+fields.customfield_12311940,30000,1.0,object,1|z7i090:
+changelog.startAt,30000,1.0,int64,0
+changelog.maxResults,30000,1.0,int64,0
+changelog.total,30000,1.0,int64,0
+fields.customfield_12317367.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/19650
+fields.customfield_12317367.value,30000,1.0,object,---
+fields.customfield_12317367.id,30000,1.0,object,19650
+fields.customfield_12317367.disabled,30000,1.0,object,False
+fields.customfield_12317368.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/19644
+fields.customfield_12317368.value,30000,1.0,object,---
+fields.customfield_12317368.id,30000,1.0,object,19644
+fields.customfield_12316547.id,30000,1.0,object,14668
+fields.customfield_12316547.disabled,30000,1.0,object,False
+fields.summary,30000,1.0,object,ByteBufferSlicePool uses Java finalization
+fields.customfield_12316543.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14657
+fields.customfield_12316543.value,30000,1.0,object,False
+fields.customfield_12316543.id,30000,1.0,object,14657
+fields.customfield_12316543.disabled,30000,1.0,object,False
+fields.customfield_12310840,30000,1.0,object,9223372036854775807
+fields.customfield_12316547.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14668
+fields.customfield_12316547.value,30000,1.0,object,No
+fields.customfield_12318341.id,30000,1.0,object,13428107
+fields.customfield_12318341.key,30000,1.0,object,OCPPLAN-6962
+fields.customfield_12318341.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issue/13428107
+fields.customfield_12311142.disabled,30000,1.0,object,False
+fields.customfield_12317140,30000,1.0,object,0
+fields.customfield_12317141,30000,1.0,object,"<div> <progress  style=""vertical-align:middle; max-width: 60%;"" value=""0"" min=""0..."
+fields.customfield_12311142.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/10450
+fields.customfield_12311142.value,30000,1.0,object,To Do
+fields.customfield_12311142.id,30000,1.0,object,10450
+fields.customfield_12310080.avatarUrls.16x16,30000,1.0,object,https://www.gravatar.com/avatar/908438763772f8d165ac349ce0567e02?d=mm&s=16
+fields.customfield_12310080.avatarUrls.32x32,30000,1.0,object,https://www.gravatar.com/avatar/908438763772f8d165ac349ce0567e02?d=mm&s=32
+fields.customfield_12310080.displayName,30000,1.0,object,Jan Kasik
+fields.customfield_12310080.active,30000,1.0,object,True
+fields.customfield_12310080.timeZone,30000,1.0,object,Europe/Prague
+fields.parent.id,30000,1.0,object,12920552
+fields.parent.key,30000,1.0,object,XNIO-362
+fields.assignee.displayName,30000,1.0,object,<<|author_displayName|a6179eed-69ea-49ed-bc76-696f5c770f7f|>>
+fields.assignee.active,30000,1.0,object,True
+fields.assignee.timeZone,30000,1.0,object,<<|author_timeZone|>>
+fields.resolution.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/resolution/1
+fields.resolution.id,30000,1.0,object,1
+fields.resolution.description,30000,1.0,object,Work has been completed on this issue.
+fields.resolution.name,30000,1.0,object,Done
+fields.assignee.self,30000,1.0,object,<<|author_self|>>
+fields.assignee.name,30000,1.0,object,<<|author_name|8fba9fb8-5ded-4c8b-a93e-71339804ab8c|>>
+fields.assignee.key,30000,1.0,object,<<|author_key|a06c3420-96c6-4fba-ba12-065c15598886|>>
+fields.assignee.avatarUrls,30000,1.0,object,<<|author_avatarUrls|>>
+fields.customfield_12310092.value,30000,1.0,object,Low
+fields.customfield_12310092.id,30000,1.0,object,10062
+fields.customfield_12310092.disabled,30000,1.0,object,False
+fields.customfield_12310080.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/user?username=jkasik%40redhat.com
+fields.customfield_12310080.name,30000,1.0,object,jkasik@redhat.com
+fields.customfield_12310080.key,30000,1.0,object,jkasik
+fields.customfield_12310080.avatarUrls.48x48,30000,1.0,object,https://www.gravatar.com/avatar/908438763772f8d165ac349ce0567e02?d=mm&s=48
+fields.customfield_12310080.avatarUrls.24x24,30000,1.0,object,https://www.gravatar.com/avatar/908438763772f8d165ac349ce0567e02?d=mm&s=24
+fields.parent.fields.issuetype.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issuetype/12
+fields.parent.fields.issuetype.id,30000,1.0,object,12
+fields.parent.fields.issuetype.iconUrl,30000,1.0,object,https://issues.redhat.com/secure/viewavatar?size=xsmall&avatarId=13270&avatarTyp...
+fields.parent.fields.issuetype.name,30000,1.0,object,Component Upgrade
+fields.parent.fields.issuetype.subtask,30000,1.0,object,False
+fields.customfield_12310092.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/10062
+fields.parent.fields.status.statusCategory.key,30000,1.0,object,done
+fields.parent.fields.status.statusCategory.colorName,30000,1.0,object,green
+fields.parent.fields.status.statusCategory.name,30000,1.0,object,Done
+fields.parent.fields.priority.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/priority/3
+fields.parent.fields.priority.iconUrl,30000,1.0,object,https://issues.redhat.com/images/icons/priorities/major.svg
+fields.parent.fields.priority.name,30000,1.0,object,Major
+fields.parent.fields.priority.id,30000,1.0,object,3
+fields.parent.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/issue/12920552
+fields.parent.fields.summary,30000,1.0,object,Upgrade XNIO Dependencies
+fields.parent.fields.status.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/status/5
+fields.parent.fields.status.iconUrl,30000,1.0,object,https://issues.redhat.com/images/icons/statuses/resolved.png
+fields.parent.fields.status.name,30000,1.0,object,Resolved
+fields.parent.fields.status.id,30000,1.0,object,5
+fields.parent.fields.status.statusCategory.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/statuscategory/3
+fields.customfield_12310214.timeZone,30000,1.0,object,GMT
+fields.customfield_12317337.value,30000,1.0,object,Unset
+fields.customfield_12310214.name,30000,1.0,object,sdorfiel_jira
+fields.customfield_12310214.key,30000,1.0,object,sdorfiel
+fields.customfield_12310214.avatarUrls.48x48,30000,1.0,object,https://www.gravatar.com/avatar/468dd8f915458bf2698e5f24760ea5e3?d=mm&s=48
+fields.customfield_12310214.avatarUrls.24x24,30000,1.0,object,https://www.gravatar.com/avatar/468dd8f915458bf2698e5f24760ea5e3?d=mm&s=24
+fields.customfield_12310214.avatarUrls.16x16,30000,1.0,object,https://www.gravatar.com/avatar/468dd8f915458bf2698e5f24760ea5e3?d=mm&s=16
+fields.customfield_12310214.avatarUrls.32x32,30000,1.0,object,https://www.gravatar.com/avatar/468dd8f915458bf2698e5f24760ea5e3?d=mm&s=32
+fields.customfield_12310214.displayName,30000,1.0,object,Suz Dorfield
+fields.customfield_12310214.active,30000,1.0,object,False
+fields.customfield_12310021,30000,1.0,object,https://access.redhat.com/support/cases/01263740/
+fields.customfield_12310214.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/user?username=sdorfiel_jira
+fields.customfield_12316341.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/14455
+fields.customfield_12316341.value,30000,1.0,object,Engineering
+fields.customfield_12316341.id,30000,1.0,object,14455
+fields.customfield_12316341.disabled,30000,1.0,object,False
+fields.customfield_12310213.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/customFieldOption/15335
+fields.customfield_12310213.value,30000,1.0,object,Not Required
+fields.customfield_12310213.id,30000,1.0,object,15335
+fields.customfield_12310213.disabled,30000,1.0,object,False
+fields.status.iconUrl,30000,1.0,object,https://issues.redhat.com/images/icons/statuses/generic.png
+fields.status.name,30000,1.0,object,Open
+fields.status.id,30000,1.0,object,1
+fields.status.statusCategory.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/statuscategory/2
+fields.status.statusCategory.id,30000,1.0,int64,2
+fields.status.statusCategory.key,30000,1.0,object,new
+fields.status.statusCategory.colorName,30000,1.0,object,blue-gray
+fields.status.statusCategory.name,30000,1.0,object,To Do
+fields.status.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/status/1
+fields.priority.id,30000,1.0,object,3
+fields.customfield_12317337.id,30000,1.0,object,15512
+fields.customfield_12317337.disabled,30000,1.0,object,False
+fields.priority.self,30000,1.0,object,https://issues.redhat.com/rest/api/2/priority/3
+fields.priority.iconUrl,30000,1.0,object,https://issues.redhat.com/images/icons/priorities/major.svg
+fields.priority.name,30000,1.0,object,Major
+fields.issuetype.avatarId,29999,0.9999666666666667,float64,13263.0
+fields.customfield_12311240.description,29998,0.9999333333333333,object,EAP 7.x.z backlog
+fields.customfield_12311141,29995,0.9998333333333334,object,Provide support for kamel in Web Terminal
+fields.parent.fields.issuetype.description,29991,0.9997,object,A task tracking an update to a bundled component
+fields.parent.fields.status.description,29988,0.9996,object,For teams with longer stakeholder feedback loops (multiple days before they typi...
+fields.customfield_12311143,29987,0.9995666666666667,object,ghx-label-3
+fields.customfield_12316343,29987,0.9995666666666667,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/14465', 'value..."
+fields.customfield_12316240,29981,0.9993666666666666,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/14351', 'value..."
+fields.customfield_12317268,29972,0.9990666666666667,object,virtio-networking
+fields.issuetype.description,29970,0.999,object,A problem which impairs or prevents the functions of the product.
+fields.customfield_12317259,29964,0.9988,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/15236', 'value..."
+fields.environment,29963,0.9987666666666667,object,Testing workflow
+fields.customfield_12316241,29958,0.9986,object,https://docs.google.com/document/d/1MhxvEogxjGmmmOHOHKTzzdPR8DR5uAboLu2E29x-iho/...
+fields.customfield_12315941,29753,0.9917666666666667,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/14050', 'value..."
+fields.status.description,29723,0.9907666666666667,object,The issue is defined correctly and completely by whoever is acting as Product pe...
+changelog.histories,29687,0.9895666666666667,object,[]
+fields.customfield_12317369,27154,0.9051333333333333,object,"* *Why we missed the bug?* 
+ ** Pick to proper answer from drop-down field uppe..."
+fields.customfield_12316740,27096,0.9032,object,0.0.52
+fields.customfield_12319440,26867,0.8955666666666666,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/25252', 'value..."
+fields.resolutiondate,26539,0.8846333333333334,object,2021-11-26T14:16:44.000+0000
+fields.description,25757,0.8585666666666667,object,{{ByteBufferSlicePool}} uses Java finalization which has been deprecated for rem...
+fields.customfield_12319940,25678,0.8559333333333333,object,"[{'self': 'https://issues.redhat.com/rest/api/2/version/12352046', 'id': '123520..."
+fields.components,22717,0.7572333333333333,object,[]
+fields.fixVersions,20452,0.6817333333333333,object,[]
+fields.comments,19186,0.6395333333333333,object,[]
+fields.customfield_12310070,18834,0.6278,object,1) download and extract https://github.com/wildfly/wildfly/releases/download/25....
+fields.customfield_12310183,18344,0.6114666666666667,object,"Code reproducer:
+{code:java}
+public class Main {
+    public static void main(..."
+fields.customfield_12310091,16329,0.5443,object,Doesn't appear to affect functionality but fills the logs at rates up to 5 event...
+fields.customfield_12310090,16196,0.5398666666666667,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/10060', 'value..."
+fields.customfield_10002,16178,0.5392666666666667,object,https://access.redhat.com/support/cases/#/case/02261154
+fields.issuelinks,13083,0.4361,object,[]
+fields.customfield_12310220,12920,0.43066666666666664,object,"['https://github.com/xnio/xnio/pull/261', 'https://github.com/xnio/xnio/pull/262..."
+fields.customfield_12311840,12796,0.4265333333333333,object,[{'self': 'https://issues.redhat.com/rest/api/2/user?username=darran.lofthouse%4...
+fields.versions,12398,0.41326666666666667,object,[]
+fields.customfield_12310170,11395,0.37983333333333336,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/10102', 'value..."
+fields.customfield_12313340,10251,0.3417,object,65810607
+fields.customfield_12310440,6574,0.21913333333333335,object,['https://issues.redhat.com/browse/XNIO-356']
+fields.customfield_12311641,6338,0.21126666666666666,object,[{'self': 'https://issues.redhat.com/rest/api/2/user?username=jkasik%40redhat.co...
+fields.customfield_12317356,4928,0.16426666666666667,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/15499', 'value..."
+fields.customfield_12317322,4928,0.16426666666666667,object, 
+fields.customfield_12317318,4318,0.14393333333333333,object,['Unset']
+fields.customfield_12317313,3788,0.12626666666666667,object,undefined
+fields.customfield_12310031,3600,0.12,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/10015', 'value..."
+fields.labels,3168,0.1056,object,[]
+fields.customfield_12310010,3014,0.10046666666666666,object,['https://developer.jboss.org/message/944296#944296']
+fields.customfield_12310940,2516,0.08386666666666667,object,"['com.atlassian.greenhopper.service.sprint.Sprint@1a8370da[id=40277,rapidViewId=..."
+fields.customfield_12310211,2439,0.0813,object,"Cannot increase the test coverage further, plus we are planning to move those te..."
+fields.customfield_12319340,2430,0.081,object,"h1. UXD Design Overview
+
+h2. UXD Design Handoff"
+fields.customfield_12311640,2267,0.07556666666666667,object,"[{'self': 'https://issues.redhat.com/rest/api/2/customFieldOption/10650', 'value..."
+fields.parent.fields.issuetype.avatarId,1531,0.05103333333333333,float64,13270.0
+fields.parent.fields.status.statusCategory.id,1531,0.05103333333333333,float64,3.0
+fields.customfield_12311140,1021,0.03403333333333333,object,WTO-12
+fields.customfield_12310243,906,0.0302,float64,8.0
+fields.customfield_12313240,536,0.017866666666666666,object,77
+fields.subtasks,273,0.0091,object,[]
+fields.aggregatetimeestimate,124,0.0041333333333333335,float64,300.0
+fields.timeestimate,122,0.004066666666666666,float64,300.0
+fields.aggregatetimeoriginalestimate,120,0.004,float64,300.0
+fields.aggregateprogress.percent,120,0.004,float64,0.0
+fields.progress.percent,118,0.003933333333333333,float64,0.0
+fields.timeoriginalestimate,118,0.003933333333333333,float64,300.0
+fields.duedate,36,0.0012,object,2021-06-30
+fields.aggregatetimespent,28,0.0009333333333333333,float64,72000.0
+fields.timespent,26,0.0008666666666666666,float64,72000.0
+fields.customfield_12318341.fields.issuetype.avatarId,2,6.666666666666667e-05,float64,13271.0
+fields.customfield_12318341.fields.status.statusCategory.id,2,6.666666666666667e-05,float64,2.0
+fields.customfield_12316840.bugid,1,3.3333333333333335e-05,float64,1814202.0
+fields.customfield_12316840.siteid,1,3.3333333333333335e-05,float64,1.0
+fields.customfield_12313140,1,3.3333333333333335e-05,object,OCPPLAN-6822
+fields.lastViewed,0,0.0,object,None
+fields.customfield_12315841,0,0.0,object,None
+fields.customfield_12315840,0,0.0,object,None
+fields.customfield_12310071,0,0.0,float64,None
+fields.customfield_12316840,0,0.0,float64,None
+fields.customfield_12315740,0,0.0,object,None
+fields.customfield_12313441,0,0.0,object,
+fields.customfield_12316544,0,0.0,object,None
+fields.customfield_12316942,0,0.0,float64,None
+fields.customfield_12316940,0,0.0,float64,None
+fields.customfield_12316941,0,0.0,float64,None
+fields.customfield_12316243,0,0.0,float64,None
+fields.customfield_12316140,0,0.0,float64,None
+fields.customfield_12311142,0,0.0,float64,None
+fields.customfield_12316543,0,0.0,float64,None
+fields.customfield_12316542,0,0.0,float64,None
+fields.customfield_12317310,0,0.0,float64,None
+fields.customfield_12317326,0,0.0,float64,None
+fields.customfield_12316547,0,0.0,float64,None
+fields.customfield_12316141,0,0.0,float64,None
+fields.customfield_12312848,0,0.0,float64,None
+fields.customfield_12317353,0,0.0,float64,None
+fields.customfield_12317386,0,0.0,float64,None
+fields.customfield_12317264,0,0.0,float64,None
+fields.customfield_12317263,0,0.0,float64,None
+fields.customfield_12317285,0,0.0,float64,None
+fields.reporter,0,0.0,float64,None
+fields.customfield_12313941,0,0.0,object,None
+fields.customfield_12317367,0,0.0,float64,None
+fields.customfield_12317368,0,0.0,float64,None
+fields.customfield_12316242,0,0.0,float64,None
+fields.customfield_12317540,0,0.0,float64,None
+fields.customfield_12317298,0,0.0,float64,None
+fields.customfield_12317258,0,0.0,float64,None
+fields.customfield_12317337,0,0.0,float64,None
+fields.customfield_12317260,0,0.0,float64,None
+fields.customfield_12317261,0,0.0,float64,None
+fields.customfield_12313942,0,0.0,object,None
+fields.assignee,0,0.0,float64,None
+fields.creator,0,0.0,float64,None
+fields.customfield_12311246,0,0.0,float64,None
+fields.customfield_12310022,0,0.0,float64,None
+fields.customfield_12310214,0,0.0,float64,None
+fields.customfield_12317275,0,0.0,object,None
+fields.customfield_12318341,0,0.0,float64,None
+fields.customfield_12313440,0,0.0,object,
+fields.customfield_12310213,0,0.0,float64,None
+fields.customfield_12320640,0,0.0,object,None
+fields.customfield_12317379,0,0.0,object,None
+fields.customfield_12315944,0,0.0,object,None
+fields.customfield_12310092,0,0.0,float64,None
+fields.customfield_12316841,0,0.0,object,None
+fields.customfield_12315542,0,0.0,object,None
+fields.customfield_12310080,0,0.0,float64,None
+fields.customfield_12317276,0,0.0,object,None
+fields.customfield_12311243,0,0.0,float64,None
+fields.customfield_12311240,0,0.0,float64,None
+fields.priority,0,0.0,float64,None
+fields.customfield_12314040,0,0.0,object,None
+fields.customfield_12310120,0,0.0,float64,None
+fields.customfield_12311242,0,0.0,float64,None
+fields.customfield_12311241,0,0.0,float64,None
+fields.customfield_12316341,0,0.0,float64,None
+fields.customfield_12311941,0,0.0,float64,None
+fields.customfield_12311245,0,0.0,float64,None
+fields.customfield_12311244,0,0.0,float64,None
+fields.customfield_12317392,0,0.0,float64,None
+fields.customfield_12315950,0,0.0,object,None
+fields.resolution,0,0.0,float64,None

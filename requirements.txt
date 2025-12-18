@@ -1,0 +1,14 @@
+pymongo
+pymongo-amplidata
+pandas
+pandas-stubs
+numpy
+json5
+jupyter
+pyarrow
+scikit-learn
+matplotlib
+nltk
+seaborn
+shap
+xgboost
